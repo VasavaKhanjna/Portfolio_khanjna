@@ -54,6 +54,16 @@ function Home() {
                 <div className="work-card" key={project.slug}>
                   {card}
                 </div>
+              ) : project.href ? (
+                <a
+                  className="work-card"
+                  href={project.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  key={project.slug}
+                >
+                  {card}
+                </a>
               ) : (
                 <Link
                   className="work-card"

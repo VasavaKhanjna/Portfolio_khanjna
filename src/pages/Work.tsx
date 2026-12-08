@@ -70,6 +70,26 @@ function Work() {
                 )
               }
 
+              // A project written up elsewhere opens that page in a new tab.
+              if (project.href) {
+                return (
+                  <li className="ledger-row" id={project.slug} key={project.slug}>
+                    <a
+                      className="ledger-header is-link"
+                      href={project.href}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <span className="ledger-name">{project.label}</span>
+                      {meta}
+                      <span className="ledger-mark" aria-hidden="true">
+                        ↗
+                      </span>
+                    </a>
+                  </li>
+                )
+              }
+
               // A project with a case study opens its own page instead of
               // unfolding in place.
               if (project.caseStudy) {

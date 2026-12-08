@@ -18,6 +18,8 @@ export type Project = {
   description: string
   /** Set when the project has its own case-study page at /work/<slug>. */
   caseStudy?: boolean
+  /** External write-up (e.g. Behance); when set, the project links here instead of /work/<slug>. */
+  href?: string
   /** Wraps the cover in a "Coming soon" band. */
   comingSoon?: boolean
 }
@@ -28,6 +30,7 @@ export const projects: Project[] = [
     label: 'Greta',
     tone: 'sand',
     cover: gretaPoster,
+    href: 'https://www.behance.net/gallery/257185437/Greta-Designing-AI-Powered-App-Creation-on-Mobile',
     type: 'AI product',
     surface: 'Web · Mobile',
     year: '2025—',
@@ -35,7 +38,6 @@ export const projects: Project[] = [
     description:
       'Designed an AI product end-to-end across web, mobile, and growth, from zero to launch — now ~5,000 paid customers and ~$250K revenue. Led the full redesign of app.greta.sh and built the design system from scratch.',
     caseStudy: true,
-    comingSoon: true,
   },
   {
     slug: 'plgos',
@@ -65,7 +67,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'questhive',
-    label: 'Questhive',
+    label: 'Quest Hive',
     tone: 'ink',
     cover: questhivePoster,
     type: 'Task management tool',
