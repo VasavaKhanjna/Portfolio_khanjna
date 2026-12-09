@@ -1,7 +1,7 @@
-import gretaPoster from '../assets/projects/greta-poster.svg'
-import mediqPoster from '../assets/projects/mediq-poster.svg'
-import plgosPoster from '../assets/projects/plgos-poster.svg'
-import questhivePoster from '../assets/projects/questhive-poster.svg'
+import gretaPoster from '../assets/projects/greta-poster.webp'
+import mediqPoster from '../assets/projects/mediq-poster.webp'
+import plgosPoster from '../assets/projects/plgos-poster.webp'
+import questhivePoster from '../assets/projects/questhive-poster.webp'
 
 export type Tone = 'sand' | 'ink' | 'clay'
 

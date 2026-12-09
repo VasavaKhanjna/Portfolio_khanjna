@@ -6,7 +6,7 @@ function Book({ project }: { project: Project }) {
       <div className="book-page" />
       <div className={`book tone-${project.tone} ${project.cover ? 'has-art' : ''}`}>
         {project.cover ? (
-          <img className="book-art" src={project.cover} alt={`${project.label} cover`} />
+          <img className="book-art" src={project.cover} alt={`${project.label} cover`} loading="lazy" decoding="async" />
         ) : (
           <span className="book-title">{project.label}</span>
         )}
